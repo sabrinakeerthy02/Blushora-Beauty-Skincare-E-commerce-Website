@@ -9,7 +9,7 @@ Blushora is a modern, elegant, and user-friendly beauty and skincare e-commerce 
 
 The website is designed with a soft baby pink color theme, giving it a fresh, minimal, and sophisticated appearance. Its clean layout, attractive product displays, and organized navigation make browsing products simple and enjoyable.
 
-Blushora features products from popular international and well-known brands such as Cetaphil, Simple, Rare Beauty, Huda Beauty, Rhode, Sunsilk, Dove, and Bata. Users can explore different product categories, search for their preferred items, add products to their shopping cart, and save their favorite products to the wishlist.
+Blushora Users can explore different product categories, search for their preferred items, add products to their shopping cart, and save their favorite products to the wishlist.
 
 The website includes interactive features such as product search, category navigation, wishlist, shopping cart, dark mode, and checkout functionality. These features aim to provide a convenient and engaging shopping experience.
 
