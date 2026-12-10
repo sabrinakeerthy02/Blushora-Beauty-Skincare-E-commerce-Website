@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blushora — beauty, fashion and little details that make you feel lovely.">
+  <title>Blushora | Beauty & Style Boutique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="announcement">Welcome to Blushora — discover beauty, fashion and lifestyle essentials</div>
+
+  <header class="site-header">
+    <div class="header-main-row">
+      <a class="brand" href="#home" aria-label="Blushora home">
+        <span class="brand-mark brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img"><path d="M24 5.5c3.1 5.8 5.2 8 11.8 8.7-4.7 4.4-5.8 7.2-4.1 13.5-5.9-2.6-9.1-2.6-15 0 1.7-6.3.6-9.1-4.1-13.5C19 13.5 21 11.3 24 5.5Z"/><path d="M24 20.2c2.2 2.1 3.8 4.7 4.7 7.7-3.1-.8-6.3-.8-9.4 0 .9-3 2.5-5.6 4.7-7.7Z"/><circle cx="24" cy="32.5" r="3.1"/><path d="M12 34.5c4.1 1 7.2 3.1 9.5 6.5M36 34.5c-4.1 1-7.2 3.1-9.5 6.5"/></svg>
+        </span>
+        <span class="brand-name">Blushora<span>.</span><small>BEAUTY · FASHION · LIFESTYLE</small></span>
+      </a>
+
+      <label class="header-search" aria-label="Search products">
+        <i data-lucide="search"></i>
+        <input type="search" id="headerSearch" placeholder="Search in Blushora...">
+        <button type="button" id="headerSearchBtn">Search</button>
+      </label>
+
+      <div class="header-actions">
+        <a class="icon-btn" href="#wishlist" aria-label="Wishlist"><i data-lucide="heart"></i><span class="action-count wish-action-count" id="headerWishCount">0</span></a>
+        <a class="icon-btn cart-shortcut" href="#cart" aria-label="Shopping cart"><i data-lucide="shopping-bag"></i><span class="action-count" id="actionCount">0</span></a>
+        <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Switch color theme"><i data-lucide="moon"></i></button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation"><i data-lucide="menu"></i></button>
+      </div>
+    </div>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <div class="nav-dropdown nav-item-dropdown">
+        <a class="nav-link active" href="#home"><i class="nav-icon" data-lucide="house"></i>Home <i data-lucide="chevron-down"></i></a>
+        <div class="nav-dropdown-menu"><a href="#home">Welcome</a><a href="#categories">Explore categories</a><a href="#promo">Latest offers</a></div>
+      </div>
+      <div class="nav-dropdown nav-item-dropdown">
+        <a class="nav-link" href="#products"><i class="nav-icon" data-lucide="package"></i>Products <i data-lucide="chevron-down"></i></a>
+        <div class="nav-dropdown-menu"><a href="#products" data-nav-category="All">All products</a><a href="#products">New arrivals</a><a href="#products">Best sellers</a></div>
+      </div>
+      <div class="nav-dropdown">
+        <button class="nav-link nav-category-btn" type="button"><i class="nav-icon" data-lucide="grid-2x2"></i>Categories <i data-lucide="chevron-down"></i></button>
+        <div class="nav-dropdown-menu">
+          <a href="#products" data-nav-category="All">All products</a>
+          <a href="#products" data-nav-category="Skincare">Skincare</a>
+          <a href="#products" data-nav-category="Dresses">Dresses & clothing</a>
+          <a href="#products" data-nav-category="Shoes">Shoes</a>
+          <a href="#products" data-nav-category="Ornaments">Ornaments & accessories</a>
+        </div>
+      </div>
+      <div class="nav-dropdown nav-item-dropdown">
+        <a class="nav-link" href="#wishlist"><i class="nav-icon" data-lucide="heart"></i>Wishlist <span class="nav-count" id="wishCount">0</span><i data-lucide="chevron-down"></i></a>
+        <div class="nav-dropdown-menu"><a href="#wishlist">View saved items</a><a href="#products">Discover more</a></div>
+      </div>
+      <div class="nav-dropdown nav-item-dropdown">
+        <a class="nav-link" href="#cart"><i class="nav-icon" data-lucide="shopping-cart"></i>Cart <span class="nav-count" id="navCount">0</span><i data-lucide="chevron-down"></i></a>
+        <div class="nav-dropdown-menu"><a href="#cart">View shopping bag</a><a href="#checkout">Go to checkout</a></div>
+      </div>
+      <div class="nav-dropdown nav-item-dropdown">
+        <a class="nav-link" href="#checkout"><i class="nav-icon" data-lucide="credit-card"></i>Checkout <i data-lucide="chevron-down"></i></a>
+        <div class="nav-dropdown-menu"><a href="#checkout">Order details</a><a href="#cart">Review your bag</a></div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-line"></span> YOUR BEAUTY & STYLE DESTINATION</span>
+        <h1>Feel lovely.<br><em>Look like you.</em></h1>
+        <p>Thoughtful skincare, pretty outfits and delicate details — all the little things that make your day feel special.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-dark" href="#products">Explore collection <i data-lucide="arrow-up-right"></i></a>
+          <a class="text-link" href="#categories">Discover our world <i data-lucide="arrow-down"></i></a>
+        </div>
+        <div class="hero-note"><span class="note-icon"><i data-lucide="heart"></i></span><span>Your favourite beauty and fashion finds, all in one place.</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image"></div>
+        <div class="hero-sticker"><span>THE</span><strong>BLUSH<br>ORA</strong><small>EST. 2026</small></div>
+        <div class="hero-caption">A lovely way to shop <span>✳</span></div>
+      </div>
+      <div class="hero-side-label">BEAUTY IN EVERY LITTLE THING — BLUSHORA</div>
+    </section>
+
+    <section class="promo-section section-wrap" aria-label="Blushora promotions">
+      <div class="promo-slider" id="promoSlider">
+        <article class="promo-slide active" style="--promo-image:url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1600&q=85')">
+          <div class="promo-content"><span>THE SELF-CARE EDIT</span><h2>A little care.<br><em>A lovely glow.</em></h2><p>Explore everyday skincare favourites.</p><a class="btn btn-dark" href="#products" data-promo-category="Skincare">Shop skincare <i data-lucide="arrow-up-right"></i></a></div>
+        </article>
+        <article class="promo-slide" style="--promo-image:url('https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=1600&q=85')">
+          <div class="promo-content"><span>THE STYLE EDIT</span><h2>Find your look.<br><em>Own your day.</em></h2><p>Fresh outfits for your everyday moments.</p><a class="btn btn-dark" href="#products" data-promo-category="Dresses">Shop dresses <i data-lucide="arrow-up-right"></i></a></div>
+        </article>
+        <article class="promo-slide" style="--promo-image:url('https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1600&q=85')">
+          <div class="promo-content"><span>THE LITTLE DETAILS</span><h2>Small details.<br><em>Big sparkle.</em></h2><p>Accessories to finish your look.</p><a class="btn btn-dark" href="#products" data-promo-category="Ornaments">Shop accessories <i data-lucide="arrow-up-right"></i></a></div>
+        </article>
+        <button class="promo-arrow promo-prev" id="promoPrev" aria-label="Previous promotion"><i data-lucide="chevron-left"></i></button>
+        <button class="promo-arrow promo-next" id="promoNext" aria-label="Next promotion"><i data-lucide="chevron-right"></i></button>
+        <div class="promo-dots" id="promoDots"><button class="active" aria-label="Show promotion 1"></button><button aria-label="Show promotion 2"></button><button aria-label="Show promotion 3"></button></div>
+      </div>
+    </section>
+
+    <section class="category-section section-wrap" id="categories">
+      <div class="section-heading">
+        <div><span class="eyebrow">FIND YOUR FAVOURITE</span><h2>A little something <em>for every you.</em></h2></div>
+        <p>From your skincare shelf to your favourite outfit, find pieces that feel just right.</p>
+      </div>
+      <div class="category-grid">
+        <button class="category-card cat-skin" data-category="Skincare"><span class="cat-number">01 / CARE</span><span class="cat-title">Skin<br>care</span><span class="cat-arrow"><i data-lucide="arrow-up-right"></i></span></button>
+        <button class="category-card cat-dress" data-category="Dresses"><span class="cat-number">02 / WEAR</span><span class="cat-title">Pretty<br>dresses</span><span class="cat-arrow"><i data-lucide="arrow-up-right"></i></span></button>
+        <button class="category-card cat-shoes" data-category="Shoes"><span class="cat-number">03 / STEP</span><span class="cat-title">Lovely<br>shoes</span><span class="cat-arrow"><i data-lucide="arrow-up-right"></i></span></button>
+        <button class="category-card cat-jewelry" data-category="Ornaments"><span class="cat-number">04 / GLOW</span><span class="cat-title">Little<br>sparkles</span><span class="cat-arrow"><i data-lucide="arrow-up-right"></i></span></button>
+      </div>
+    </section>
+
+    <section class="products-section section-wrap" id="products">
+      <div class="section-heading product-heading">
+        <div><span class="eyebrow">THE BLUSHORA COLLECTION</span><h2>Picked with <em>love.</em></h2></div>
+        <p>Good things, lovely details, and a little joy in every package.</p>
+      </div>
+      <div class="shop-toolbar">
+        <label class="search-box"><i data-lucide="search"></i><input type="search" id="searchInput" placeholder="Search your little favourites..." aria-label="Search products"></label>
+        <div class="toolbar-selects">
+          <select id="categoryFilter" aria-label="Filter by category">
+            <option value="All">All categories</option><option>Skincare</option><option>Dresses</option><option>Shoes</option><option>Ornaments</option>
+          </select>
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="default">Sort: Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+      <div class="results-line"><span id="resultCount">Showing all pieces</span><span>BEAUTY · FASHION · LIFESTYLE</span></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+
+    <section class="wishlist-section section-wrap" id="wishlist">
+      <div class="section-heading">
+        <div><span class="eyebrow">YOUR SAVED FAVOURITES</span><h2>Wish <em>list.</em></h2></div>
+        <p>Keep the pieces you love close, and add them to your bag whenever you are ready.</p>
+      </div>
+      <div class="product-grid" id="wishlistGrid">
+        <div class="empty-products">Your wishlist is empty. Tap the heart on a product to save it here.</div>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <span class="quote-flower">✳</span><p>“Beauty begins the moment you decide to be <em>yourself.</em>”</p><span class="quote-by">A LITTLE BLUSHORA REMINDER</span>
+    </section>
+
+    <section class="cart-section section-wrap" id="cart">
+      <div class="section-heading">
+        <div><span class="eyebrow">YOUR LOVELY FINDS</span><h2>Shopping <em>bag.</em></h2></div>
+        <span class="cart-small-note"><i data-lucide="package-heart"></i> Your picks, all in one place</span>
+      </div>
+      <div class="cart-layout">
+        <div class="cart-items" id="cartItems"><div class="empty-state"><i data-lucide="shopping-bag"></i><h3>Your bag is waiting</h3><p>Add something lovely from our collection.</p><a class="btn btn-outline" href="#products">Explore products</a></div></div>
+        <aside class="summary-card">
+          <span class="eyebrow">THE TOTAL EDIT</span><h3>Order summary</h3>
+          <div class="summary-row"><span>Items</span><strong id="summaryItems">0</strong></div>
+          <div class="summary-row"><span>Subtotal</span><strong id="subtotal">৳0</strong></div>
+          <div class="summary-row"><span>Delivery</span><strong id="delivery">৳80</strong></div>
+          <div class="summary-divider"></div>
+          <div class="summary-row total-row"><span>Total</span><strong id="cartTotal">৳0</strong></div>
+          <a class="btn btn-dark full-btn" href="#checkout">Continue to checkout <i data-lucide="arrow-right"></i></a>
+          <p class="secure-note"><i data-lucide="heart"></i> A little care in every order.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="checkout-section section-wrap" id="checkout">
+      <div class="section-heading">
+        <div><span class="eyebrow">ALMOST YOURS</span><h2>Make it <em>official.</em></h2></div>
+        <p>Just a few details and your lovely picks will be ready.</p>
+      </div>
+      <div class="checkout-layout">
+        <form class="checkout-form" id="checkoutForm">
+          <h3>Delivery details</h3>
+          <div class="form-grid">
+            <label class="form-field full-field">Full name<input type="text" id="fullName" placeholder="Your full name" required></label>
+            <label class="form-field">Email address<input type="email" id="email" placeholder="you@example.com" required></label>
+            <label class="form-field">Phone number<input type="tel" id="phone" placeholder="01XXXXXXXXX" pattern="[0-9+ -]{8,16}" required></label>
+            <label class="form-field full-field">Delivery address<textarea id="address" rows="3" placeholder="House, road, area, city..." required></textarea></label>
+          </div>
+          <p class="form-hint"><i data-lucide="info"></i> Demo checkout only — no real payment is collected.</p>
+          <button class="btn btn-dark full-btn" type="submit">Place my order <i data-lucide="arrow-up-right"></i></button>
+          <p class="order-message" id="orderMessage" role="status"></p>
+        </form>
+        <aside class="checkout-summary">
+          <span class="eyebrow">JUST FOR YOU</span><h3>Your order</h3>
+          <div id="checkoutItems" class="checkout-items"><p class="muted">Your selected items will appear here.</p></div>
+          <div class="summary-divider"></div>
+          <div class="summary-row"><span>Subtotal</span><strong id="checkoutSubtotal">৳0</strong></div>
+          <div class="summary-row"><span>Delivery</span><strong id="checkoutDelivery">৳80</strong></div>
+          <div class="summary-row total-row"><span>Total</span><strong id="checkoutTotal">৳0</strong></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+
+  <div class="modal-backdrop" id="productModal" aria-hidden="true">
+    <div class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modalName">
+      <button class="modal-close" id="modalClose" aria-label="Close product details">×</button>
+      <img id="modalImage" src="" alt="">
+      <div class="modal-copy">
+        <span class="eyebrow" id="modalCategory"></span>
+        <h2 id="modalName">Product name</h2>
+        <div class="modal-rating" id="modalRating"></div>
+        <strong class="modal-price" id="modalPrice"></strong>
+        <p id="modalDescription"></p>
+        <button class="btn btn-dark" id="modalAdd">Add to Cart <i data-lucide="shopping-bag"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="brand footer-brand" href="#home" aria-label="Blushora home">
+        <span class="brand-mark brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img"><path d="M24 5.5c3.1 5.8 5.2 8 11.8 8.7-4.7 4.4-5.8 7.2-4.1 13.5-5.9-2.6-9.1-2.6-15 0 1.7-6.3.6-9.1-4.1-13.5C19 13.5 21 11.3 24 5.5Z"/><path d="M24 20.2c2.2 2.1 3.8 4.7 4.7 7.7-3.1-.8-6.3-.8-9.4 0 .9-3 2.5-5.6 4.7-7.7Z"/><circle cx="24" cy="32.5" r="3.1"/><path d="M12 34.5c4.1 1 7.2 3.1 9.5 6.5M36 34.5c-4.1 1-7.2 3.1-9.5 6.5"/></svg>
+        </span>
+        <span class="brand-name">Blushora<span>.</span><small>BEAUTY · FASHION · LIFESTYLE</small></span>
+      </a>
+      <p>Little things. Lovely feelings.<br>Always, with love.</p>
+      <div class="footer-links"><a href="#home">Home</a><a href="#products">Shop</a><a href="#cart">Cart</a><a href="#checkout">Checkout</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Blushora. Student project for CCE-1206.</span><span>DESIGNED &amp; DEVELOPED BY&nbsp; <strong class="creator-name">S&nbsp;A&nbsp;B&nbsp;R&nbsp;I&nbsp;N&nbsp;A&nbsp;&nbsp;&nbsp;&nbsp;R&nbsp;I&nbsp;K&nbsp;I&nbsp;T&nbsp;A</strong></span></div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>

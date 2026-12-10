@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+:root{--bg:#f8f7f1;--surface:#fffefa;--pink:#e2e9df;--pink2:#cbd8c9;--rose:#ad7565;--deep:#263b34;--text:#3f4a43;--muted:#849087;--line:#e6e8df;--shadow:0 16px 45px rgba(38,59,52,.09);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;transition:background .25s,color .25s}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.announcement{text-align:center;background:var(--deep);color:#fff4f6;padding:10px 15px;font-size:11px;letter-spacing:.11em}.announcement strong{color:#d8bd8a}
+.site-header{height:82px;padding:0 6.5%;display:flex;align-items:center;justify-content:space-between;background:rgba(255,254,250,.94);backdrop-filter:blur(14px);position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px}.brand-mark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--pink);color:var(--deep)}.brand-mark svg{width:23px}.brand-name{font:700 23px 'Playfair Display',serif;letter-spacing:-.7px;color:var(--deep);line-height:1}.brand-name>span{color:var(--rose)}.brand-name small{display:block;font:600 8px 'DM Sans',sans-serif;letter-spacing:2px;margin-top:6px;color:var(--muted)}
+.main-nav{display:flex;gap:34px}.nav-link{font-size:12px;font-weight:600;color:var(--muted);transition:.2s}.nav-link:hover,.nav-link.active{color:var(--rose)}.nav-count{background:var(--pink);color:var(--deep);border-radius:20px;padding:2px 6px;font-size:10px;margin-left:3px}.header-actions{display:flex;align-items:center;gap:9px}.icon-btn{width:38px;height:38px;border:0;background:transparent;display:grid;place-items:center;position:relative;color:var(--deep);cursor:pointer;border-radius:50%}.icon-btn:hover{background:var(--pink)}.icon-btn svg{width:18px}.action-count{position:absolute;right:0;top:0;background:var(--rose);color:white;font-size:9px;min-width:15px;height:15px;border-radius:50%;display:grid;place-items:center}.menu-toggle{display:none;border:0;background:none;color:var(--deep)}
+.section-wrap{width:min(1160px,87%);margin:auto}.hero{min-height:590px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7%;padding-top:62px;padding-bottom:75px;position:relative}.eyebrow{font-size:9px;letter-spacing:2.2px;font-weight:700;color:var(--rose)}.eyebrow-line{display:inline-block;width:26px;height:1px;background:var(--rose);vertical-align:middle;margin-right:8px}.hero h1{font:600 clamp(52px,6vw,78px)/1.04 'Playfair Display',serif;letter-spacing:-2.8px;color:var(--deep);margin:24px 0}.hero h1 em,.section-heading h2 em{font-weight:500;color:var(--rose)}.hero-copy>p{max-width:430px;font-size:14px;line-height:1.9;color:var(--muted)}.hero-buttons{display:flex;align-items:center;gap:25px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 21px;border-radius:4px;font-size:11px;font-weight:700;letter-spacing:.03em;border:1px solid transparent;cursor:pointer;transition:.2s}.btn svg{width:15px}.btn-dark{background:var(--deep);color:#fff}.btn-dark:hover{background:var(--rose);transform:translateY(-2px)}.text-link{font-size:11px;font-weight:700;color:var(--deep)}.text-link svg{width:13px;vertical-align:middle;margin-left:5px}.hero-note{display:flex;align-items:center;gap:10px;margin-top:58px;color:var(--muted);font-size:10px;letter-spacing:.04em}.note-icon{width:28px;height:28px;background:var(--pink);color:var(--deep);border-radius:50%;display:grid;place-items:center}.note-icon svg{width:13px}.hero-art{height:455px;position:relative;background:#dce5d8;border-radius:48% 48% 4px 4px;overflow:visible}.hero-image{position:absolute;inset:0;border-radius:48% 48% 4px 4px;background:linear-gradient(0deg,rgba(70,35,46,.08),transparent),url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85') center/cover}.hero-sticker{position:absolute;left:-42px;top:52px;width:112px;height:112px;border-radius:50%;background:#f7f2e8;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--rose);transform:rotate(-10deg);box-shadow:var(--shadow)}.hero-sticker span,.hero-sticker small{font-size:8px;letter-spacing:2px}.hero-sticker strong{font:700 20px/.95 'Playfair Display',serif;text-align:center;color:var(--deep);margin:5px}.hero-caption{position:absolute;right:-18px;bottom:25px;background:var(--deep);color:#fff;padding:13px 17px;font:italic 14px 'Playfair Display',serif}.hero-caption span{color:#d8bd8a;margin-left:10px}.hero-side-label{position:absolute;right:-48px;top:44%;writing-mode:vertical-rl;font-size:8px;letter-spacing:2px;color:var(--muted)}
+.category-section,.products-section,.cart-section,.checkout-section{padding:65px 0 90px}.section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:35px;gap:25px}.section-heading h2{font:600 clamp(34px,4vw,48px)/1.15 'Playfair Display',serif;color:var(--deep);margin:12px 0 0;letter-spacing:-1px}.section-heading>p{max-width:330px;color:var(--muted);font-size:12px;line-height:1.8;margin:0 0 4px}.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.category-card{height:225px;border:0;border-radius:3px;padding:20px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;position:relative;overflow:hidden;transition:.25s;background-size:cover;background-position:center}.category-card:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(25,43,35,.62),rgba(25,43,35,.05))}.category-card>*{position:relative}.category-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.cat-skin{background-image:url('https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=600&q=80')}.cat-dress{background-image:url('https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=600&q=80')}.cat-shoes{background-image:url('https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=600&q=80')}.cat-jewelry{background-image:url('https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=600&q=80')}.cat-number{font-size:8px;letter-spacing:2px;color:#fff}.cat-title{font:600 30px/1.05 'Playfair Display',serif;color:white}.cat-arrow{position:absolute;right:17px;bottom:18px;color:white}.cat-arrow svg{width:17px}
+.products-section{background:var(--surface);width:100%;padding-left:6.5%;padding-right:6.5%}.products-section>.section-heading,.products-section>.shop-toolbar,.products-section>.results-line,.products-section>.product-grid{max-width:1160px;margin-left:auto;margin-right:auto}.shop-toolbar{display:flex;justify-content:space-between;gap:15px;margin-bottom:18px}.search-box{height:45px;display:flex;align-items:center;gap:10px;border:1px solid var(--line);padding:0 14px;flex:1;max-width:470px;background:var(--bg)}.search-box svg{width:16px;color:var(--muted)}.search-box input{border:0;outline:0;background:transparent;width:100%;font-size:11px;color:var(--text)}.toolbar-selects{display:flex;gap:10px}.toolbar-selects select{border:1px solid var(--line);background:var(--bg);color:var(--text);padding:0 13px;font-size:10px;outline:0;min-width:145px}.results-line{display:flex;justify-content:space-between;color:var(--muted);font-size:9px;letter-spacing:1.2px;margin-bottom:20px!important}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:27px 17px}.product-card{min-width:0}.product-image-wrap{height:250px;background:#edf0e9;position:relative;overflow:hidden}.product-image{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s}.product-card:hover .product-image{transform:scale(1.05)}.product-tag{position:absolute;left:12px;top:12px;background:#f8f7f1;color:var(--rose);padding:6px 9px;font-size:8px;letter-spacing:1px}.wish-btn{position:absolute;right:11px;top:10px;width:31px;height:31px;border:0;border-radius:50%;background:#fffefa;color:var(--rose);display:grid;place-items:center;cursor:pointer}.wish-btn svg{width:15px}.wish-btn.liked{background:var(--rose);color:white}.product-info{padding:13px 2px}.product-category{font-size:8px;letter-spacing:1.5px;color:var(--rose);text-transform:uppercase}.product-name{font:600 17px 'Playfair Display',serif;color:var(--deep);margin:6px 0}.product-bottom{display:flex;align-items:center;justify-content:space-between}.product-price{font-size:12px;font-weight:700;color:var(--deep)}.add-btn{border:1px solid var(--pink2);background:transparent;color:var(--rose);padding:8px 11px;font-size:9px;font-weight:700;cursor:pointer;transition:.2s}.add-btn:hover{background:var(--rose);color:white;border-color:var(--rose)}.empty-products{grid-column:1/-1;text-align:center;padding:50px;color:var(--muted)}
+.quote-band{padding:68px 15px;text-align:center;background:var(--pink);color:var(--deep)}.quote-flower{font-size:22px;color:var(--rose)}.quote-band p{font:italic 27px 'Playfair Display',serif;margin:15px 0}.quote-band p em{color:var(--rose)}.quote-by{font-size:8px;letter-spacing:2px;color:var(--muted)}
+.cart-layout,.checkout-layout{display:grid;grid-template-columns:1.6fr .8fr;gap:35px;align-items:start}.cart-items{display:flex;flex-direction:column;gap:13px}.cart-item{display:grid;grid-template-columns:95px 1fr auto;align-items:center;gap:17px;padding:13px;background:var(--surface);border:1px solid var(--line)}.cart-item img{width:95px;height:100px;object-fit:cover}.cart-item h4{font:600 17px 'Playfair Display',serif;color:var(--deep);margin:0 0 6px}.cart-item small{font-size:9px;color:var(--muted)}.cart-item-price{font-size:11px;font-weight:700;margin-top:9px}.quantity-control{display:flex;align-items:center;gap:11px;margin-top:10px}.quantity-control button{width:24px;height:24px;border:1px solid var(--line);background:var(--bg);color:var(--text);cursor:pointer}.quantity-control span{font-size:11px}.remove-btn{border:0;background:transparent;color:var(--rose);font-size:9px;cursor:pointer;margin-top:9px}.summary-card,.checkout-summary{background:var(--surface);border:1px solid var(--line);padding:27px;box-shadow:var(--shadow)}.summary-card h3,.checkout-summary h3,.checkout-form h3{font:600 23px 'Playfair Display',serif;color:var(--deep);margin:8px 0 25px}.summary-row{display:flex;justify-content:space-between;margin:15px 0;font-size:11px;color:var(--muted)}.summary-row strong{color:var(--deep)}.summary-divider{height:1px;background:var(--line);margin:18px 0}.total-row{font-size:14px;color:var(--deep)}.total-row strong{font-size:18px;color:var(--rose)}.full-btn{width:100%;margin-top:14px}.secure-note{display:flex;align-items:center;justify-content:center;gap:7px;color:var(--muted);font-size:9px;margin:18px 0 0}.secure-note svg{width:13px;color:var(--rose)}.empty-state{text-align:center;background:var(--surface);border:1px dashed var(--pink2);padding:45px 15px}.empty-state>svg{width:30px;color:var(--rose)}.empty-state h3{font:600 22px 'Playfair Display',serif;color:var(--deep);margin:12px 0 5px}.empty-state p{font-size:11px;color:var(--muted);margin-bottom:20px}.btn-outline{border-color:var(--pink2);color:var(--rose)}
+.checkout-section{background:var(--pink);width:100%;padding-left:6.5%;padding-right:6.5%}.checkout-section>.section-heading,.checkout-layout{max-width:1160px;margin-left:auto;margin-right:auto}.checkout-form{background:var(--surface);padding:30px;border:1px solid rgba(38,59,52,.12)}.checkout-form h3{margin-top:0}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.form-field{display:flex;flex-direction:column;gap:8px;font-size:10px;font-weight:700;color:var(--text)}.full-field{grid-column:1/-1}.form-field input,.form-field textarea{width:100%;border:1px solid var(--line);background:var(--bg);padding:13px;color:var(--text);outline:0;font-size:11px;resize:vertical}.form-field input:focus,.form-field textarea:focus{border-color:var(--rose)}.form-hint{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:9px;margin:18px 0}.form-hint svg{width:13px}.checkout-items{display:flex;flex-direction:column;gap:12px}.checkout-mini{display:flex;justify-content:space-between;gap:12px;font-size:10px;color:var(--muted)}.checkout-mini strong{color:var(--deep)}.muted{color:var(--muted);font-size:11px}.order-message{font-size:11px;line-height:1.6;color:#548268;margin-bottom:0}.site-footer{background:var(--deep);color:#f8f7f1;padding:45px 6.5% 18px}.footer-top{display:flex;align-items:center;justify-content:space-between;padding-bottom:35px}.footer-brand .brand-name{color:#f8f7f1}.footer-brand .brand-name small{color:#cbd8c9}.footer-top>p{font:italic 17px/1.6 'Playfair Display',serif;color:#dce5d8}.footer-links{display:flex;gap:20px}.footer-links a{font-size:10px;color:#dce5d8}.footer-links a:hover{color:#fff}.footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:17px;display:flex;justify-content:space-between;font-size:8px;letter-spacing:1px;color:#b8c4b9}
+body.dark{--bg:#18221e;--surface:#222e28;--pink:#35483d;--pink2:#52695a;--rose:#d2a18d;--deep:#f1eee5;--text:#e9e8df;--muted:#aab5aa;--line:#39483e;--shadow:0 16px 45px rgba(0,0,0,.22)}body.dark .site-header{background:rgba(24,34,30,.94)}body.dark .brand-name,body.dark .hero h1,body.dark .section-heading h2,body.dark .product-name,body.dark .product-price,body.dark .summary-row strong,body.dark .cart-item h4,body.dark .summary-card h3,body.dark .checkout-summary h3,body.dark .checkout-form h3{color:var(--deep)}body.dark .products-section{background:var(--surface)}body.dark .quote-band{background:#35483d}body.dark .category-card:before{background:linear-gradient(0deg,rgba(10,24,18,.72),rgba(10,24,18,.08))}body.dark .hero-sticker,body.dark .product-tag,body.dark .wish-btn{background:#222e28;color:var(--rose)}body.dark .hero-sticker strong{color:var(--deep)}body.dark .btn-dark{background:#dce5d8;color:#263b34}body.dark .site-footer{background:#111915}body.dark .announcement{background:#111915}body.dark .checkout-section{background:#263b34}
+@media(max-width:900px){.main-nav{gap:17px}.hero{gap:5%}.hero-art{height:390px}.product-grid{grid-template-columns:repeat(3,1fr)}.category-card{height:190px}.hero-side-label{display:none}}
+@media(max-width:650px){.announcement{font-size:9px}.site-header{height:68px;padding:0 5%}.brand-name{font-size:20px}.brand-mark{width:36px;height:36px}.menu-toggle{display:block;margin-left:auto;margin-right:8px}.header-actions{gap:0}.main-nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--surface);padding:18px 7%;box-shadow:var(--shadow);flex-direction:column;gap:18px}.main-nav.open{display:flex}.hero{grid-template-columns:1fr;padding-top:48px;gap:35px}.hero h1{font-size:58px}.hero-art{height:340px;width:88%;margin:0 auto}.hero-sticker{left:-25px;width:90px;height:90px}.hero-sticker strong{font-size:17px}.hero-caption{right:-18px}.hero-note{margin-top:35px}.section-wrap{width:90%}.section-heading{display:block}.section-heading>p{margin-top:12px}.category-section,.products-section,.cart-section,.checkout-section{padding-top:50px;padding-bottom:60px}.category-grid{grid-template-columns:repeat(2,1fr);gap:10px}.category-card{height:190px;padding:14px}.cat-title{font-size:26px}.products-section,.checkout-section{padding-left:5%;padding-right:5%}.shop-toolbar{display:block}.search-box{max-width:none;margin-bottom:10px}.toolbar-selects select{height:40px;min-width:0;flex:1}.toolbar-selects{width:100%}.product-grid{grid-template-columns:repeat(2,1fr);gap:20px 12px}.product-image-wrap{height:205px}.product-name{font-size:15px}.add-btn{padding:7px 8px}.results-line span:last-child{display:none}.quote-band{padding:50px 15px}.quote-band p{font-size:22px}.cart-layout,.checkout-layout{grid-template-columns:1fr;gap:20px}.cart-item{grid-template-columns:75px 1fr auto;gap:10px}.cart-item img{width:75px;height:85px}.cart-item h4{font-size:15px}.summary-card,.checkout-summary{padding:22px}.checkout-form{padding:22px}.form-grid{grid-template-columns:1fr}.full-field{grid-column:auto}.footer-top{align-items:flex-start;gap:20px;flex-wrap:wrap}.footer-top>p{font-size:15px}.footer-links{width:100%;flex-wrap:wrap}.footer-bottom{gap:10px;flex-direction:column}.hero-buttons{gap:15px;flex-wrap:wrap}}
+
+
+/* Bonus features: product details modal, ratings and wishlist */
+.wishlist-section{padding:65px 0 85px}
+.product-rating{display:flex;align-items:center;gap:5px;font-size:9px;color:#c58b42;margin:5px 0 9px}
+.product-rating span{color:var(--muted)}
+.details-btn{border:0;background:transparent;color:var(--muted);font-size:9px;text-decoration:underline;cursor:pointer;padding:7px 0}
+.modal-backdrop{position:fixed;inset:0;background:rgba(24,14,20,.62);display:none;align-items:center;justify-content:center;padding:20px;z-index:100}
+.modal-backdrop.show{display:flex}
+.product-modal{position:relative;background:var(--surface);color:var(--text);width:min(720px,100%);display:grid;grid-template-columns:1fr 1fr;box-shadow:0 20px 70px #0004}
+.product-modal>img{width:100%;height:390px;object-fit:cover;background:var(--pink)}
+.modal-copy{padding:42px 30px;align-self:center}
+.modal-copy h2{font:600 30px/1.15 'Playfair Display',serif;color:var(--deep);margin:12px 0}
+.modal-rating{color:#c58b42;font-size:12px;margin:10px 0}
+.modal-price{display:block;color:var(--rose);font-size:18px;margin:12px 0}
+.modal-copy p{font-size:12px;line-height:1.8;color:var(--muted);margin-bottom:22px}
+.modal-close{position:absolute;right:12px;top:8px;border:0;background:var(--surface);color:var(--deep);font-size:28px;width:35px;height:35px;border-radius:50%;cursor:pointer;z-index:2}
+body.dark .product-modal{background:var(--surface)}
+@media(max-width:650px){.product-modal{grid-template-columns:1fr;max-height:90vh;overflow:auto}.product-modal>img{height:220px}.modal-copy{padding:25px}.modal-copy h2{font-size:25px}}
+
+/* Blushora botanical palette finishing touches */
+.announcement{background:#263b34;color:#f8f7f1}
+.announcement strong{color:#d8bd8a}
+.quote-band{background:#e2e9df}
+body.dark .quote-band{background:#35483d}
+.hero-sticker{background:#f7f2e8}
+.product-tag{color:#8c5e50}
+
+/* Consistent botanical luxury palette: ivory, sage, forest green and terracotta. */
+
+
+/* Updated Blushora logo, category navigation and rotating promotional banner */
+.brand-monogram{font:700 25px 'Playfair Display',serif;letter-spacing:-2px;border:1px solid var(--deep);position:relative}
+.brand-monogram:after{content:'✳';position:absolute;font:10px 'DM Sans',sans-serif;right:5px;top:3px;color:var(--rose)}
+.nav-dropdown{position:relative;display:flex;align-items:center}
+.nav-category-btn{border:0;background:transparent;padding:0;cursor:pointer;display:flex;align-items:center;gap:4px}
+.nav-category-btn svg{width:12px;height:12px}
+.nav-dropdown-menu{display:none;position:absolute;top:calc(100% + 22px);left:-16px;min-width:190px;padding:9px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);z-index:30}
+.nav-dropdown:hover .nav-dropdown-menu,.nav-dropdown:focus-within .nav-dropdown-menu{display:grid}
+.nav-dropdown-menu a{padding:11px 12px;font-size:11px;color:var(--text);transition:.2s}
+.nav-dropdown-menu a:hover{background:var(--pink);color:var(--deep)}
+.promo-section{padding:5px 0 50px}
+.promo-slider{height:330px;position:relative;overflow:hidden;background:var(--pink)}
+.promo-slide{position:absolute;inset:0;display:flex;align-items:center;opacity:0;visibility:hidden;transition:opacity .7s ease; background-image:linear-gradient(90deg,rgba(248,247,241,.97) 0%,rgba(248,247,241,.88) 38%,rgba(248,247,241,.08) 100%),var(--promo-image);background-size:cover;background-position:center}
+.promo-slide.active{opacity:1;visibility:visible}
+.promo-content{padding:35px 7%;max-width:560px}
+.promo-content>span{font-size:9px;font-weight:700;letter-spacing:2.5px;color:var(--rose)}
+.promo-content h2{font:600 clamp(32px,4vw,49px)/1.08 'Playfair Display',serif;color:var(--deep);margin:13px 0}
+.promo-content h2 em{color:var(--rose);font-weight:500}
+.promo-content p{font-size:12px;color:var(--muted);margin:0 0 20px}
+.promo-content .btn{padding:12px 16px}
+.promo-arrow{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:rgba(255,254,250,.9);color:var(--deep);display:grid;place-items:center;cursor:pointer;z-index:3}
+.promo-arrow svg{width:17px}.promo-prev{left:15px}.promo-next{right:15px}
+.promo-dots{position:absolute;bottom:15px;left:7%;display:flex;gap:7px;z-index:3}
+.promo-dots button{width:7px;height:7px;padding:0;border:0;border-radius:50%;background:#aab4a8;cursor:pointer}
+.promo-dots button.active{width:22px;border-radius:8px;background:var(--deep)}
+@media(max-width:900px){.main-nav{gap:15px}.site-header{padding:0 4%}.promo-section{width:92%}}
+@media(max-width:650px){.nav-dropdown{display:block}.nav-dropdown-menu{position:static;box-shadow:none;border:0;border-top:1px solid var(--line);padding-left:12px;background:transparent}.nav-dropdown:hover .nav-dropdown-menu{display:none}.nav-dropdown:focus-within .nav-dropdown-menu{display:grid}.promo-section{padding:0 0 35px}.promo-slider{height:300px}.promo-slide{background-image:linear-gradient(90deg,rgba(248,247,241,.96) 0%,rgba(248,247,241,.82) 62%,rgba(248,247,241,.25) 100%),var(--promo-image)}.promo-content{padding:25px 12%}.promo-arrow{width:30px;height:30px}.promo-prev{left:7px}.promo-next{right:7px}}
+
+
+/* Blushora signature floral emblem and hover menus for every navigation item */
+.brand-emblem{border-radius:13px 13px 13px 3px;background:linear-gradient(145deg,#e7eee4,#f7eee8);border:1px solid #b7c8b8;box-shadow:0 5px 14px rgba(38,59,52,.10);position:relative;overflow:hidden}
+.brand-emblem:before{content:"";position:absolute;inset:4px;border:1px solid rgba(173,117,101,.42);border-radius:9px 9px 9px 2px}
+.brand-emblem svg{width:29px;height:29px;fill:none;stroke:var(--rose);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;position:relative}
+.nav-item-dropdown>.nav-link{display:flex;align-items:center;gap:4px;white-space:nowrap}
+.nav-item-dropdown>.nav-link>svg{width:11px;height:11px;transition:transform .2s}
+.nav-item-dropdown:hover>.nav-link>svg,.nav-item-dropdown:focus-within>.nav-link>svg{transform:rotate(180deg)}
+.nav-dropdown-menu{top:calc(100% + 14px);border-radius:10px;min-width:205px;padding:8px}
+.nav-dropdown-menu:before{content:"";position:absolute;left:0;right:0;top:-15px;height:16px}
+.nav-dropdown-menu a{border-radius:6px}
+.nav-item-dropdown .nav-dropdown-menu{left:-14px}
+@media(max-width:900px){.main-nav{gap:13px}.nav-link{font-size:11px}.brand{gap:8px}.brand-name{font-size:21px}}
+@media(max-width:650px){.brand-emblem{width:36px;height:36px}.brand-emblem svg{width:25px}.nav-item-dropdown{display:block}.nav-item-dropdown>.nav-link{width:max-content}.nav-dropdown-menu{top:auto;left:0;min-width:190px;margin-top:8px}.nav-item-dropdown:hover .nav-dropdown-menu{display:none}.nav-item-dropdown:focus-within .nav-dropdown-menu{display:grid}.nav-dropdown-menu:before{display:none}}
+
+
+/* Daraz-inspired two-level header: brand/search row above the navigation row */
+.site-header{height:auto;min-height:0;padding:0 6.5%;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;background:rgba(255,254,250,.97);}
+.header-main-row{min-height:88px;display:grid;grid-template-columns:minmax(190px,250px) minmax(220px,1fr) auto;align-items:center;gap:34px;width:100%;}
+.brand{width:max-content;gap:12px;}
+.brand-emblem{width:48px;height:48px;}
+.brand-emblem svg{width:32px;height:32px;}
+.brand-name{font-size:25px;}
+.header-search{height:43px;max-width:620px;width:100%;display:flex;align-items:center;gap:10px;padding:0 6px 0 15px;background:#f0f2ec;border:1px solid #e1e6dc;border-radius:7px;color:var(--muted);}
+.header-search>svg{width:17px;flex:0 0 auto;}
+.header-search input{height:100%;min-width:0;flex:1;border:0;outline:0;background:transparent;color:var(--text);font:12px 'DM Sans',sans-serif;}
+.header-search button{height:33px;padding:0 18px;border:0;border-radius:5px;background:var(--deep);color:#fffefa;font:600 11px 'DM Sans',sans-serif;cursor:pointer;}
+.header-search button:hover{opacity:.88;}
+.header-actions{gap:12px;}
+.main-nav{min-height:47px;display:flex;align-items:center;justify-content:center;gap:clamp(24px,4vw,58px);border-top:1px solid var(--line);width:100%;}
+.nav-link{font-size:12px;}
+.nav-dropdown-menu{top:calc(100% + 13px);}
+.menu-toggle{display:none;}
+body.dark .header-search{background:#26352d;border-color:#3d5145;}
+body.dark .header-search input{color:var(--text);}
+@media(max-width:900px){.site-header{padding:0 4%;}.header-main-row{grid-template-columns:auto minmax(180px,1fr) auto;gap:18px;}.brand-name{font-size:22px;}.brand-name small{font-size:7px;letter-spacing:1.5px;}.main-nav{gap:clamp(15px,3vw,28px);}}
+@media(max-width:650px){
+ .site-header{padding:0 5%;}
+ .header-main-row{min-height:75px;grid-template-columns:auto 1fr;gap:8px;}
+ .brand{gap:8px;}
+ .brand-emblem{width:38px;height:38px;}
+ .brand-emblem svg{width:25px;height:25px;}
+ .brand-name{font-size:20px;}
+ .brand-name small{font-size:6px;letter-spacing:1px;margin-top:4px;}
+ .header-search{grid-column:1/-1;grid-row:2;height:38px;margin:0 0 10px;max-width:none;}
+ .header-main-row{padding-top:10px;}
+ .header-actions{justify-self:end;gap:2px;}
+ .header-actions .icon-btn{width:32px;height:34px;}
+ .header-actions .theme-toggle{display:none;}
+ .menu-toggle{display:grid;place-items:center;width:34px;height:34px;margin:0;border:0;background:transparent;color:var(--deep);}
+ .main-nav{display:none;position:absolute;top:122px;left:0;right:0;z-index:35;background:var(--surface);padding:17px 7%;box-shadow:var(--shadow);flex-direction:column;align-items:flex-start;gap:16px;border-top:1px solid var(--line);}
+ .main-nav.open{display:flex;}
+ .nav-dropdown{display:block;width:100%;}
+ .nav-item-dropdown>.nav-link{width:max-content;}
+ .nav-dropdown-menu{position:static;box-shadow:none;border:0;border-top:1px solid var(--line);padding:7px 0 0 12px;background:transparent;margin-top:7px;}
+ .nav-dropdown:hover .nav-dropdown-menu{display:none;}
+ .nav-dropdown:focus-within .nav-dropdown-menu{display:grid;}
+ .nav-dropdown-menu:before{display:none;}
+}
+
+
+/* Navigation labels with matching icons */
+.main-nav .nav-link{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.main-nav .nav-link .nav-icon{width:15px;height:15px;stroke-width:1.8;flex:0 0 auto;color:var(--rose)}
+.main-nav .nav-link>svg[data-lucide="chevron-down"]{width:11px;height:11px;margin-left:1px}
+.nav-category-btn{font-family:inherit}
+@media(max-width:650px){.main-nav .nav-link .nav-icon{width:16px;height:16px}.main-nav .nav-link{gap:9px}}
+
+/* Creator credit in the footer */
+.creator-name{font-weight:600;color:#f8f7f1;letter-spacing:1.2px}
